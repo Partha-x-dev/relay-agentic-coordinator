@@ -1,0 +1,1674 @@
+[
+  {
+    "timestamp": "2026-12-07T16:50:32.634741+00:00",
+    "step": "brief_parse",
+    "actor": "agent_1",
+    "action": "llm_brief_parse",
+    "details": "Extracted brief for Northstar Logistics with skills ['Computer', 'Business']",
+    "day_label": ""
+  },
+  {
+    "timestamp": "2026-12-07T16:50:32.635364+00:00",
+    "step": "plan_rule_check",
+    "actor": "rules",
+    "action": "check_plan_rules",
+    "details": "Plan v1 findings (2): ['WARNING [Payer Rule 3]: ABC pays for Business unless contract explicitly overrides (got client).', 'APPROVAL REQUIRED [Payer Rule 5]: ABC spend reaches Rs 80,000 (> Rs 60,000). Account lead approval required before go-live.']",
+    "day_label": ""
+  },
+  {
+    "timestamp": "2026-12-07T16:50:32.636830+00:00",
+    "step": "plan_approval",
+    "actor": "human",
+    "action": "approve_plan_v1",
+    "details": "Coordinator / Account Lead approved Plan v1 for go-live.",
+    "day_label": ""
+  },
+  {
+    "timestamp": "2026-12-07T16:50:32.639774+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "biztalk_attendance_2026-11-16.csv: extracted 0 events, 0 review items",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.281078+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "coordinator_notes.txt: extracted 1 events, 0 review items",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.284922+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "skillcraft_attendance_2026-11-16.csv: extracted 18 events, 1 review items",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "Unmatched trainee ref 'one guy sent back from computer class': No confident match for 'one guy sent back from computer class'",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T01 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T02 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T03 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T04 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T05 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T06 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T08 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T09 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T10 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T11 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.287623+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T13 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.288973+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T14 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.288973+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T15 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.288973+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T16 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.288973+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T17 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.288973+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T18 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.288973+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T19 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.288973+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T20 Computer attendance=P (1/1)",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:50:47.288973+00:00",
+    "step": "risk_scan",
+    "actor": "agent_2",
+    "action": "detect_stuck_and_at_risk",
+    "details": "Generated 0 alert(s) for day1",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:03.570894+00:00",
+    "step": "draft_comms",
+    "actor": "agent_3",
+    "action": "draft_daily_communications",
+    "details": "Drafted 2 pending message(s) using compact digest (117 chars).",
+    "day_label": "day1"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:03.572991+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "biztalk_attendance_2026-11-17.csv: extracted 0 events, 0 review items",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:33.026594+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "coordinator_notes.txt: extracted 3 events, 0 review items",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.171453+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "email_from_trainee.txt: extracted 1 events, 0 review items",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.187449+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "skillcraft_attendance_2026-11-17.csv: extracted 20 events, 1 review items",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.188446+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T02: logged client_query",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.188446+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T03: In training -> Dropped",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.189446+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "Unmatched trainee ref 'Riya': Ambiguous first name 'Riya' matches ['T02', 'T11']",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "Unmatched trainee ref 'Nikhil Prasad <nikhil.prasad@mail.example.com>': No confident match for 'Nikhil Prasad <nikhil.prasad@mail.example.com>'",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T01 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T02 Computer attendance=A (1/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T03 is already in terminal stage Dropped",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T04 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T05 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T06 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T08 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T09 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T10 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.190450+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T11 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T12 Computer attendance=P (1/1)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T13 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T14 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T15 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T15 Computer attendance=A (2/3)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T16 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T17 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T18 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T19 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T20 Computer attendance=P (2/2)",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:51:49.191448+00:00",
+    "step": "risk_scan",
+    "actor": "agent_2",
+    "action": "detect_stuck_and_at_risk",
+    "details": "Generated 2 alert(s) for day2",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:52:19.687237+00:00",
+    "step": "draft_comms",
+    "actor": "agent_3",
+    "action": "draft_daily_communications",
+    "details": "Drafted 4 pending message(s) using compact digest (289 chars).",
+    "day_label": "day2"
+  },
+  {
+    "timestamp": "2026-12-07T16:52:19.717749+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "biztalk_attendance_2026-11-18.csv: extracted 0 events, 0 review items",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:52:19.737142+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "biztalk_test_results_2026-11-18.csv: extracted 20 events, 0 review items",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:41.785146+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "coordinator_notes.txt: extracted 4 events, 1 review items",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.636615+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "email_from_client.txt: extracted 1 events, 0 review items",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.656544+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "skillcraft_attendance_2026-11-18.csv: extracted 19 events, 1 review items",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.658556+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T01 Business test=78 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.658556+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T02 Business test=AB (passed=False)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T03 is already in terminal stage Dropped",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T04 Business test=70 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T05 Business test=52 (passed=False)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T06 Business test=66 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T07 Business test=61 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T08 Business test=84 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T09 Business test=73 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T10 Business test=88 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T11 Business test=69 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T12 Business test=75 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T13 Business test=80 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T14 Business test=62 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T15 Business test=71 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T16 Business test=65 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T17 Business test=59 (passed=False)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T18 Business test=77 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T19 Business test=90 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T20 Business test=68 (passed=True)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "No trainee target for event day3_coordinator_notes_1",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "No trainee target for event day3_coordinator_notes_2",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T03 is already in terminal stage Dropped",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.659850+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "No trainee target for event day3_coordinator_notes_4",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "Unmatched trainee ref 'N/A (client)': No confident match for 'N/A (client)'",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T01 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T02 Computer attendance=A (1/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T03 is already in terminal stage Dropped",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T04 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T05 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T06 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T08 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T09 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T10 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T11 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T12 Computer attendance=P (2/2)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T13 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T14 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T15 Computer attendance=P (3/4)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T16 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T17 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T18 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T19 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.661229+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T20 Computer attendance=P (3/3)",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.662641+00:00",
+    "step": "risk_scan",
+    "actor": "agent_2",
+    "action": "detect_stuck_and_at_risk",
+    "details": "Generated 4 alert(s) for day3",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:53:58.670364+00:00",
+    "step": "scope_change",
+    "actor": "agent_2",
+    "action": "create_plan_v2",
+    "details": "Plan v2 added Logic (CodeNest Online CN-L-48). Findings=['WARNING [Payer Rule 3]: ABC pays for Business unless contract explicitly overrides (got client).', 'APPROVAL REQUIRED [Payer Rule 5]: ABC spend reaches Rs 133,000 (> Rs 60,000). Account lead approval required before go-live.']. Reopened=0",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:54:34.968002+00:00",
+    "step": "draft_comms",
+    "actor": "agent_3",
+    "action": "draft_daily_communications",
+    "details": "Drafted 5 pending message(s) using compact digest (465 chars).",
+    "day_label": "day3"
+  },
+  {
+    "timestamp": "2026-12-07T16:55:10.082238+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "coordinator_notes.txt: extracted 4 events, 0 review items",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:55:29.860439+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "email_from_vendor_codenest.txt: extracted 1 events, 0 review items",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:55:46.583034+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "email_from_vendor_logicleap.txt: extracted 1 events, 0 review items",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:03.838894+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "email_from_vendor_skillcraft.txt: extracted 1 events, 0 review items",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:03.846900+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "skillcraft_attendance_2026-11-18_RESEND.csv: extracted 19 events, 1 review items",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:03.851899+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "skillcraft_attendance_2026-11-19.csv: extracted 19 events, 1 review items",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.752133+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "whatsapp_replies_logic_fee.txt: extracted 0 events, 0 review items",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.754311+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T06: logged scope_change",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.754857+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T03 is already in terminal stage Dropped",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.754857+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T02: In training -> Dropped",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.757019+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "Unmatched trainee ref 'SkillCraft': No confident match for 'SkillCraft'",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.758075+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "Unmatched trainee ref 'Neha Kapoor': No confident match for 'Neha Kapoor'",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.759636+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "Unmatched trainee ref 'admissions@logicleap.example.com': No confident match for 'admissions@logicleap.example.com'",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.760652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "Unmatched trainee ref 'Neha Kapoor': No confident match for 'Neha Kapoor'",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.760652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T01 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.760652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T02 is already in terminal stage Dropped",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.760652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T03 is already in terminal stage Dropped",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T04 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T05 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T06 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T08 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T09 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T10 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T11 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T12 Computer attendance=P (3/3)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T13 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T14 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T15 Computer attendance=P (4/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T16 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T17 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T18 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T19 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T20 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.761652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T01 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T02 is already in terminal stage Dropped",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T03 is already in terminal stage Dropped",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T04 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T05 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T06 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T08 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T09 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T10 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T11 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T12 Computer attendance=P (4/4)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T13 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T14 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T15 Computer attendance=P (5/6)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T16 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T17 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T18 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T19 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.762652+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T20 Computer attendance=P (5/5)",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:56:54.763653+00:00",
+    "step": "risk_scan",
+    "actor": "agent_2",
+    "action": "detect_stuck_and_at_risk",
+    "details": "Generated 2 alert(s) for day4",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:57:25.080794+00:00",
+    "step": "draft_comms",
+    "actor": "agent_3",
+    "action": "draft_daily_communications",
+    "details": "Drafted 3 pending message(s) using compact digest (300 chars).",
+    "day_label": "day4"
+  },
+  {
+    "timestamp": "2026-12-07T16:57:25.113436+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "biztalk_retest_results_2026-11-20.csv: extracted 2 events, 0 review items",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:58:28.188848+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "coordinator_notes.txt: extracted 0 events, 0 review items",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.005136+00:00",
+    "step": "parse_text",
+    "actor": "agent_1",
+    "action": "parse_text_update",
+    "details": "email_from_trainee.txt: extracted 0 events, 0 review items",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.024974+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "skillcraft_attendance_2026-11-20.csv: extracted 19 events, 1 review items",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.055028+00:00",
+    "step": "parse_csv",
+    "actor": "agent_1",
+    "action": "parse_vendor_csv",
+    "details": "skillcraft_test_results_2026-11-20.csv: extracted 18 events, 1 review items",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.060033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T05 Business retest=68 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.060033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T17 Business retest=AB (passed=False)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.060033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T01 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.060033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T02 is already in terminal stage Dropped",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.060033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T03 is already in terminal stage Dropped",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.060033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T04 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.060033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T05 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.060033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T06 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.060033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T08 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T09 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T10 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T11 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T12 Computer attendance=P (5/5)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T13 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T14 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T15 Computer attendance=P (6/7)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T16 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T17 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T18 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T19 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T20 Computer attendance=P (6/6)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T01 Computer test=82 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.061033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "skipped",
+    "details": "T03 is already in terminal stage Dropped",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T04 Computer test=48 (passed=False)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T05 Computer test=66 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T06 Computer test=74 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T08 Computer test=88 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T09 Computer test=63 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T10 Computer test=91 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T11 Computer test=77 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T12 Computer test=71 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T13 Computer test=85 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T14 Computer test=60 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T15 Computer test=79 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T16 Computer test=69 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T17 Computer test=72 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T18 Computer test=64 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T19 Computer test=81 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "apply_event",
+    "actor": "agent_2",
+    "action": "applied",
+    "details": "T20 Computer test=90 (passed=True)",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T16:59:45.062033+00:00",
+    "step": "risk_scan",
+    "actor": "agent_2",
+    "action": "detect_stuck_and_at_risk",
+    "details": "Generated 2 alert(s) for day5",
+    "day_label": "day5"
+  },
+  {
+    "timestamp": "2026-12-07T17:00:29.707361+00:00",
+    "step": "draft_comms",
+    "actor": "agent_3",
+    "action": "draft_daily_communications",
+    "details": "Drafted 4 pending message(s) using compact digest (303 chars).",
+    "day_label": "day5"
+  }
+]

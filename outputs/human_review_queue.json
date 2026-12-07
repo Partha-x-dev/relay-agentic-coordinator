@@ -1,0 +1,112 @@
+[
+  {
+    "item_id": "rev_00ac2df2",
+    "source_agent": "agent_1",
+    "reason": "CSV name match failed: No confident match for 'Mohd Arif'",
+    "raw_payload": {
+      "sl_no": "7",
+      "trainee_name": "Mohd Arif",
+      "batch": "SC-C-46",
+      "status": "P"
+    },
+    "source_file": "skillcraft_attendance_2026-11-16.csv",
+    "day_label": "day1",
+    "resolved": false
+  },
+  {
+    "item_id": "rev_ad359069",
+    "source_agent": "agent_1",
+    "reason": "CSV name match failed: No confident match for 'Mohd Arif'",
+    "raw_payload": {
+      "sl_no": "7",
+      "trainee_name": "Mohd Arif",
+      "batch": "SC-C-46",
+      "status": "P"
+    },
+    "source_file": "skillcraft_attendance_2026-11-17.csv",
+    "day_label": "day2",
+    "resolved": false
+  },
+  {
+    "item_id": "rev_b8c331d7",
+    "source_agent": "agent_1",
+    "reason": "Local model failed or returned invalid schema after 1 retry: ValidationError: 1 validation error for TextUpdateList\nitems.3.trainee_ref\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_type",
+    "raw_payload": {
+      "raw_response": "{\n  \"items\": [\n    {\n      \"event_type\": \"drop_written\",\n      \"trainee_ref\": \"Neha\",\n      \"skill\": null,\n      \"status_or_value\": \"Riya dropped\",\n      \"is_uncertain\": false,\n      \"certainty_reason\": \"heard from the girls in the batch\",\n      \"confidence\": 1.0,\n      \"evidence\": \"Riya dropped? confirm.\",\n      \"status_or_value\": \"Riya dropped\"\n    },\n    {\n      \"event_type\": \"uncertain_note\",\n      \"trainee_ref\": \"Rahul\",\n      \"skill\": null,\n      \"status_or_value\": \"may skip\",\n      \"is_uncertain\": true,\n      \"certainty_reason\": \"heard from the girls in the batch\",\n      \"confidence\": 1.0,\n      \"evidence\": \"Rahul not well, may skip tomorrow.\",\n      \"status_or_value\": \"Rahul may skip\"\n    },\n    {\n      \"event_type\": \"scope_change\",\n      \"trainee_ref\": \"Sourav\",\n      \"skill\": null,\n      \"status_or_value\": \"still not answering\",\n      \"is_uncertain\": true,\n      \"certainty_reason\": \"heard from the girls in the batch\",\n      \"confidence\": 1.0,\n      \"evidence\": \"Sourav still not answering. 2nd WhatsApp sent 11am.\",\n      \"status_or_value\": \"Sourav still not answering\"\n    },\n    {\n      \"event_type\": \"client_query\",\n      \"trainee_ref\": null,\n      \"skill\": \"Logic\",\n      \"status_or_value\": \"Client wants Logic added\",\n      \"is_uncertain\": false,\n      \"certainty_reason\": \"Client wants Logic added!! need to check vendors + who pays.\",\n      \"confidence\": 1.0,\n      \"evidence\": \"Client wants Logic added!! need to check vendors + who pays.\",\n      \"status_or_value\": \"Client wants Logic added\"\n    }\n  ],\n  \"confidence\": 0.9\n}",
+      "prompt_excerpt": "Filename: coordinator_notes.txt\n\nWed 18 Nov - Neha\n- Riya dropped? confirm.  (heard from the girls in the batch)\n- Rahul not well, may skip tomorrow.\n- Sourav still not answering. 2nd WhatsApp sent 11am.\n- Client wants Logic added!! need to check vendors + who pays."
+    },
+    "source_file": "coordinator_notes.txt",
+    "day_label": "day3",
+    "resolved": false
+  },
+  {
+    "item_id": "rev_1b5c3820",
+    "source_agent": "agent_1",
+    "reason": "CSV name match failed: No confident match for 'Mohd Arif'",
+    "raw_payload": {
+      "sl_no": "7",
+      "trainee_name": "Mohd Arif",
+      "batch": "SC-C-46",
+      "status": "P"
+    },
+    "source_file": "skillcraft_attendance_2026-11-18.csv",
+    "day_label": "day3",
+    "resolved": false
+  },
+  {
+    "item_id": "rev_b241e443",
+    "source_agent": "agent_1",
+    "reason": "CSV name match failed: No confident match for 'Mohd Arif'",
+    "raw_payload": {
+      "sl_no": "7",
+      "trainee_name": "Mohd Arif",
+      "batch": "SC-C-46",
+      "status": "P"
+    },
+    "source_file": "skillcraft_attendance_2026-11-18_RESEND.csv",
+    "day_label": "day4",
+    "resolved": false
+  },
+  {
+    "item_id": "rev_5de30625",
+    "source_agent": "agent_1",
+    "reason": "CSV name match failed: No confident match for 'Mohd Arif'",
+    "raw_payload": {
+      "sl_no": "7",
+      "trainee_name": "Mohd Arif",
+      "batch": "SC-C-46",
+      "status": "P"
+    },
+    "source_file": "skillcraft_attendance_2026-11-19.csv",
+    "day_label": "day4",
+    "resolved": false
+  },
+  {
+    "item_id": "rev_50ff1267",
+    "source_agent": "agent_1",
+    "reason": "CSV name match failed: No confident match for 'Mohd Arif'",
+    "raw_payload": {
+      "sl_no": "7",
+      "trainee_name": "Mohd Arif",
+      "batch": "SC-C-46",
+      "status": "P"
+    },
+    "source_file": "skillcraft_attendance_2026-11-20.csv",
+    "day_label": "day5",
+    "resolved": false
+  },
+  {
+    "item_id": "rev_0c83e878",
+    "source_agent": "agent_1",
+    "reason": "CSV name match failed: No confident match for 'Mohd Arif'",
+    "raw_payload": {
+      "sl_no": "6",
+      "trainee_name": "Mohd Arif",
+      "test": "Computer SC-C-46",
+      "marks": "70"
+    },
+    "source_file": "skillcraft_test_results_2026-11-20.csv",
+    "day_label": "day5",
+    "resolved": false
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "brief": {
+    "project_code": "LH-01",
+    "client_name": "Lumenhealth",
+    "contact_name": "Anita Rao",
+    "contact_email": "anita@lumenhealth.example.com",
+    "role_title": "Freshers for Billing Team",
+    "location": "Bhubaneswar",
+    "work_mode": "on-site",
+    "headcount": 15,
+    "requested_skills": [
+      "Computer"
+    ],
+    "preferred_mode": "unknown",
+    "preferred_vendors": {},
+    "start_date": "",
+    "interview_date": "",
+    "offer_date": "",
+    "joining_date": "",
+    "raw_text": "From: Anita Rao <anita@lumenhealth.example.com>\nTo: Vikram Sethi <vikram.sethi@abccorp.example.com>\nDate: Wed, 11 Nov 2026 11:02 IST\nSubject: freshers for billing team\n\nHi Vikram,\nwe need around 15 freshers for our billing back-office in Bhubaneswar, ideally starting early Jan. They should know computers well and be good with customers on the phone. Some of them may need certification, our auditors like that. Cost we can discuss.\nAlso are your trainees ok with night shifts?\nThanks\nAnita\n",
+    "clarifying_questions": [
+      "Are your trainees ok with night shifts?",
+      "Can you provide details on the certification requirements?"
+    ]
+  },
+  "draft_plan": {
+    "project_code": "LH-01",
+    "version": 1,
+    "client_name": "Lumenhealth",
+    "status": "draft",
+    "work_mode": "on-site",
+    "location": "Bhubaneswar",
+    "headcount": 15,
+    "stages_in_order": [
+      "Enrolled",
+      "In training",
+      "Training complete",
+      "Certification (if required)",
+      "Ready for interview",
+      "Interviewed",
+      "Shortlisted",
+      "Offered",
+      "Onboarded"
+    ],
+    "tracks": [
+      {
+        "track_id": "V5_Computer",
+        "skill": "Computer",
+        "vendor_id": "V5",
+        "vendor_name": "Eastern Skills Hub",
+        "batch_code": "ES-C-02",
+        "mode": "classroom",
+        "city": "Bhubaneswar",
+        "payer": "client",
+        "certification_required": false,
+        "fee_per_trainee_inr": 3800,
+        "certification_fee_inr": 1500,
+        "seats_available": 15,
+        "start_date": "2027-01-04",
+        "end_date": "2027-01-08",
+        "test_date": "2027-01-08",
+        "cert_exam_date": ""
+      }
+    ],
+    "clarifying_questions": [
+      "Are your trainees ok with night shifts?",
+      "Can you provide details on the certification requirements?",
+      "What are the target interview, offer, and onboarding dates?"
+    ],
+    "requires_account_lead_approval": false,
+    "rule_findings": [],
+    "created_at": "2026-12-07T17:01:10.489556+00:00"
+  },
+  "clarifying_questions": [
+    "Are your trainees ok with night shifts?",
+    "Can you provide details on the certification requirements?",
+    "What are the target interview, offer, and onboarding dates?"
+  ]
+}

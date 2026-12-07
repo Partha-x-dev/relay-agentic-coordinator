@@ -1,0 +1,182 @@
+[
+  {
+    "draft_id": "msg_50e7cc97",
+    "recipient_type": "trainee",
+    "recipient_name": "Sourav Pal",
+    "recipient_contact": "sourav.pal@mail.example.com",
+    "subject": "NL-01 (Plan v1) - Day 1 Training Update",
+    "body": "Hello Neha Kapoor,\n\nThis is a reminder that you have a trainee named T03 who is currently in the 'In training' stage. As of today, there are 18 trainees in this stage and 2 have been enrolled. Please ensure that T03 is progressing well and any necessary support or guidance is provided. Thank you.",
+    "day_label": "day1",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_8604ca08",
+    "recipient_type": "client",
+    "recipient_name": "Arjun Bhatia",
+    "recipient_contact": "arjun.bhatia@northstar-logistics.example.com",
+    "subject": "No active alerts today",
+    "body": "No active alerts were received today. All systems are functioning as expected.",
+    "day_label": "day1",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_2edc7b8b",
+    "recipient_type": "trainee",
+    "recipient_name": "Sourav Pal",
+    "recipient_contact": "sourav.pal@mail.example.com",
+    "subject": "Riya Sharma's Attendance Alert",
+    "body": "Riya Sharma has 1 absence(s) / low attendance (Computer (50.0%)). Please take action as per the alert.",
+    "day_label": "day2",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_8eeb5652",
+    "recipient_type": "trainee",
+    "recipient_name": "Lakshmi Nair",
+    "recipient_contact": "lakshmi.nair@mail.example.com",
+    "subject": "Lakshmi Nair's Attendance Alert",
+    "body": "Lakshmi Nair has 1 absence(s) / low attendance (Computer (66.7%)). Please take action as per the alert.",
+    "day_label": "day2",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_aa64cec9",
+    "recipient_type": "vendor",
+    "recipient_name": "TechSupport",
+    "recipient_contact": "techsupport@tech.com",
+    "subject": "System Maintenance Required",
+    "body": "System Maintenance is required for the NL-01 project. Please schedule the maintenance window as soon as possible.",
+    "day_label": "day2",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_e63e1701",
+    "recipient_type": "client",
+    "recipient_name": "Arjun Bhatia",
+    "recipient_contact": "arjun.bhatia@northstar-logistics.example.com",
+    "subject": "Project NL-01 Status Report",
+    "body": "The current status of Project NL-01 is as follows: 18 trainees are currently in training, 1 has dropped out, and 1 is enrolled. There are 2 active alerts today, one for Riya Sharma and one for Lakshmi Nair regarding their attendance issues. System maintenance is also required for the project.",
+    "day_label": "day2",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_b6615b97",
+    "recipient_type": "trainee",
+    "recipient_name": "Sourav Pal",
+    "recipient_contact": "sourav.pal@mail.example.com",
+    "subject": "Riya Sharma's Attendance Concern",
+    "body": "Riya Sharma has 2 absence(s) / low attendance (Computer (33.3%)). Please take immediate action to address this issue.",
+    "day_label": "day3",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_529dbc36",
+    "recipient_type": "trainee",
+    "recipient_name": "Lakshmi Nair",
+    "recipient_contact": "lakshmi.nair@mail.example.com",
+    "subject": "Lakshmi Nair's Attendance Concern",
+    "body": "Lakshmi Nair has 1 absence(s) / low attendance (Computer (75.0%)). Please take immediate action to address this issue.",
+    "day_label": "day3",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_0c3ca8d1",
+    "recipient_type": "trainee",
+    "recipient_name": "Zoya Rahman",
+    "recipient_contact": "zoya.rahman@mail.example.com",
+    "subject": "Zoya Rahman's Business Score Concern",
+    "body": "Zoya Rahman scored 59/100 in Business (< 60). Please schedule a free retest within 7 days.",
+    "day_label": "day3",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_ab614f02",
+    "recipient_type": "vendor",
+    "recipient_name": "TechSupport",
+    "recipient_contact": "techsupport@abc.com",
+    "subject": "System Maintenance Required",
+    "body": "System is experiencing high load and needs maintenance. Please schedule a maintenance window to avoid disruptions.",
+    "day_label": "day3",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_e3950e86",
+    "recipient_type": "client",
+    "recipient_name": "Arjun Bhatia",
+    "recipient_contact": "arjun.bhatia@northstar-logistics.example.com",
+    "subject": "Client Performance Review",
+    "body": "We have identified several areas of concern among our clients. Please review the following issues and provide necessary support: 1. Riya Sharma's attendance issues, 2. Lakshmi Nair's attendance issues, 3. Zoya Rahman's business score issues.",
+    "day_label": "day3",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_dcdb613c",
+    "recipient_type": "trainee",
+    "recipient_name": "Sourav Pal",
+    "recipient_contact": "sourav.pal@mail.example.com",
+    "subject": "Project NL-01 Day 4 Training Status",
+    "body": "Hi Neha, I noticed that T03 has not been updated in the training counts. Could you please check and update the status? Thanks!",
+    "day_label": "day4",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_83a9aeca",
+    "recipient_type": "vendor",
+    "recipient_name": "TechSupport",
+    "recipient_contact": "techsupport@abc.com",
+    "subject": "Alert: Urgent Action Required for T05 and T17",
+    "body": "TechSupport is urgently required to review the scores of T05 and T17 as they have scored below 60 in Business. Please ensure they are provided with free retest opportunities within the next 7 days.",
+    "day_label": "day4",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_64de1398",
+    "recipient_type": "client",
+    "recipient_name": "Arjun Bhatia",
+    "recipient_contact": "arjun.bhatia@northstar-logistics.example.com",
+    "subject": "Project NL-01 Day 4 Status",
+    "body": "Project NL-01 is progressing well with 18 trainees currently in training and 2 having dropped out. There are two active alerts today: T05 and T17 have scored below 60 in Business and need free retest opportunities within 7 days. TechSupport is on high alert for these issues.",
+    "day_label": "day4",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_fcbc15d3",
+    "recipient_type": "trainee",
+    "recipient_name": "Sourav Pal",
+    "recipient_contact": "sourav.pal@mail.example.com",
+    "subject": "Mehul Jain's Computer Score",
+    "body": "Mehul Jain scored 48/100 in Computer. Please schedule a free retest within the next 7 days.",
+    "day_label": "day5",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_43f82d6e",
+    "recipient_type": "trainee",
+    "recipient_name": "Zoya Rahman",
+    "recipient_contact": "zoya.rahman@mail.example.com",
+    "subject": "Zoya Rahman's Business Retest",
+    "body": "Zoya Rahman missed or failed the Business retest. Please initiate the process for a second retest under Rule 7.",
+    "day_label": "day5",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_6462cb5a",
+    "recipient_type": "vendor",
+    "recipient_name": "TechSupport",
+    "recipient_contact": "techsupport@abc.com",
+    "subject": "Immediate Action Required: T04 Mehul Jain's Computer Score",
+    "body": "Mehul Jain's Computer score is 48/100. Immediate action is required to schedule a free retest within the next 7 days.",
+    "day_label": "day5",
+    "approval_status": "approved"
+  },
+  {
+    "draft_id": "msg_07f82cd1",
+    "recipient_type": "client",
+    "recipient_name": "Arjun Bhatia",
+    "recipient_contact": "arjun.bhatia@northstar-logistics.example.com",
+    "subject": "Project NL-01 (Plan v2) Day 5 Stage Counts",
+    "body": "Project NL-01 (Plan v2) is progressing with 18 trainees in training and 2 dropped. Active alerts today include a medium alert for Mehul Jain's Computer score and a high alert for Zoya Rahman's Business retest.",
+    "day_label": "day5",
+    "approval_status": "approved"
+  }
+]
